@@ -11,13 +11,13 @@
     "db:migrate:local": "wrangler d1 execute mineard --local --file=src/db/schema.sql"
   },
   "dependencies": {
-    "hono": "^4.13.11",
-    "otpauth": "^9.4.0"
+    "hono": "^5.0.5",
+    "otpauth": "^9.6.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260908.1",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.130.0"
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
   },
   "overrides": {
     "sharp": "0.35.5"
